@@ -1,5 +1,6 @@
 {
     "files.associations": {
-        "Xadrez.C": "cpp"
+        "Xadrez.C": "cpp",
+        "TrabalhoEstacioXadrez.C": "cpp"
     }
 }
