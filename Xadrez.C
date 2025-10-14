@@ -1,3 +1,6 @@
+//Nome:Guilherme Carlos da Silva
+//Matricula:202508025604
+
 #include <stdio.h>
 
 // Função recursiva para o movimento da TORRE
