@@ -32,19 +32,15 @@ void moverRainha(int casas) {
     moverRainha(casas - 1);
 }
 
-// ================================
 // FUNÇÃO PARA O CAVALO (loops complexos)
-// ================================
-//
 // Movimento do Cavalo: duas casas para cima e uma para a direita.
-// Aqui usamos loops aninhados e controle com break/continue.
-//
+// loops aninhados e controle com break/continue
 void moverCavalo() {
     int movCima = 2;
     int movDireita = 1;
  printf("\nMovimento do CAVALO:\n");
     for(int i = 1; i <= 2; i++) {  // Loop externo: controla as duas casas para cima
-        printf("Cima\n");  // Imprime o movimento para cima
+        printf("Cima\n");  // movimento para cima
         if(i == 2) {  // Condição: só execute o loop interno na segunda iteração
             for(int j = 1; j <= 1; j++) {  // Loop interno: controla a casa para direita
                 printf("Direita\n");  // Imprime o movimento para direita
@@ -53,9 +49,7 @@ void moverCavalo() {
     }
 }
 
-// ================================
 // FUNÇÃO PRINCIPAL
-// ================================
 int main() {
     int casasTorre = 5;
     int casasBispo = 5;
